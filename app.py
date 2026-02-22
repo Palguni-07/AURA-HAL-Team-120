@@ -366,7 +366,7 @@ with st.sidebar:
 # ── Header ───────────────────────────────────────────────────
 header_left, header_right = st.columns([5, 2])
 with header_left:
-    st.markdown("# Cognitive Load Dashboard")
+    st.markdown("# AURA (Adaptive User Regulation Assistant)")
     st.caption("Real-time biometric monitoring | Posture tracking | AI-powered rescue plans")
 with header_right:
     status_ph = st.empty()
